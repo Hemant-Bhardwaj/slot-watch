@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:28:20.082Z",
+  "updatedAt": "2026-12-04T22:50:43.817Z",
   "location": "London, UK",
   "countries": [
     {
@@ -12,7 +12,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "bg",
@@ -24,7 +24,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "hr",
@@ -36,7 +36,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "cy",
@@ -48,7 +48,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "cz",
@@ -60,7 +60,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "dk",
@@ -73,11 +73,11 @@
       "waitlist": false,
       "slots": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-09",
           "count": 1
         }
       ],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "ee",
@@ -89,7 +89,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "fi",
@@ -106,7 +106,7 @@
           "count": 1
         }
       ],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "hu",
@@ -119,11 +119,11 @@
       "waitlist": false,
       "slots": [
         {
-          "date": "2027-01-05",
+          "date": "2026-12-31",
           "count": 1
         }
       ],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "is",
@@ -136,11 +136,11 @@
       "waitlist": false,
       "slots": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-07",
           "count": 1
         }
       ],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "it",
@@ -153,11 +153,11 @@
       "waitlist": false,
       "slots": [
         {
-          "date": "2026-12-17",
+          "date": "2027-01-04",
           "count": 1
         }
       ],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "lv",
@@ -169,7 +169,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "lt",
@@ -182,11 +182,11 @@
       "waitlist": false,
       "slots": [
         {
-          "date": "2026-12-17",
+          "date": "2026-12-21",
           "count": 1
         }
       ],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "mt",
@@ -198,7 +198,7 @@
       "available": false,
       "waitlist": true,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "nl",
@@ -210,7 +210,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "no",
@@ -222,7 +222,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "pt",
@@ -234,7 +234,7 @@
       "available": false,
       "waitlist": true,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "si",
@@ -246,7 +246,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "ch",
@@ -258,7 +258,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "be",
@@ -270,7 +270,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "fr",
@@ -282,7 +282,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "de",
@@ -294,7 +294,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "gr",
@@ -306,7 +306,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "es",
@@ -318,7 +318,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     },
     {
       "code": "se",
@@ -330,7 +330,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-04T15:28:20.082Z"
+      "lastChecked": "2026-12-04T22:50:43.817Z"
     }
   ]
 }
