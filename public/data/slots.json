@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:42:53.356Z",
+  "updatedAt": "2026-12-09T07:16:23.134Z",
   "location": "London, UK",
   "countries": [
     {
@@ -12,7 +12,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "bg",
@@ -24,7 +24,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "hr",
@@ -36,7 +36,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "cy",
@@ -48,7 +48,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "cz",
@@ -60,7 +60,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "dk",
@@ -73,11 +73,11 @@
       "waitlist": false,
       "slots": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "count": 1
         }
       ],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "ee",
@@ -89,7 +89,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "fi",
@@ -98,10 +98,15 @@
       "visaCenter": "VFS Global",
       "bookingUrl": "https://visa.vfsglobal.com/gbr/en/fin/schedule-appointment",
       "tracked": true,
-      "available": false,
+      "available": true,
       "waitlist": false,
-      "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "slots": [
+        {
+          "date": "2026-12-10",
+          "count": 1
+        }
+      ],
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "hu",
@@ -113,7 +118,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "is",
@@ -126,11 +131,11 @@
       "waitlist": false,
       "slots": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "count": 1
         }
       ],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "it",
@@ -147,7 +152,7 @@
           "count": 1
         }
       ],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "lv",
@@ -159,7 +164,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "lt",
@@ -171,7 +176,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "mt",
@@ -183,7 +188,7 @@
       "available": false,
       "waitlist": true,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "nl",
@@ -195,7 +200,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "no",
@@ -207,7 +212,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "pt",
@@ -219,7 +224,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "si",
@@ -231,7 +236,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "ch",
@@ -241,9 +246,9 @@
       "bookingUrl": "https://uk.tlscontact.com/appointment/gb/ldn2ch/login",
       "tracked": true,
       "available": false,
-      "waitlist": true,
+      "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "be",
@@ -255,7 +260,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "fr",
@@ -267,7 +272,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "de",
@@ -279,7 +284,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "gr",
@@ -291,7 +296,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "es",
@@ -303,7 +308,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     },
     {
       "code": "se",
@@ -315,7 +320,7 @@
       "available": false,
       "waitlist": false,
       "slots": [],
-      "lastChecked": "2026-12-08T22:42:53.356Z"
+      "lastChecked": "2026-12-09T07:16:23.134Z"
     }
   ]
 }
